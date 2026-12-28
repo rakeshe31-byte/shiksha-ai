@@ -1,0 +1,9 @@
+{
+  "name": "शिक्षा AI",
+  "short_name": "शिक्षा AI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f8f6",
+  "theme_color": "#145b49",
+  "description": "ज्ञान सबके लिए, तरक्की सबके लिए"
+}
